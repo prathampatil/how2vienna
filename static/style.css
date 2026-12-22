@@ -203,3 +203,23 @@ sup.ref a:hover { background: var(--red); color: #fff; }
   .topbar, .drawer, .feedback, .prevnext, .footer { display: none; }
   .page-wrap { display: block; }
 }
+
+/* Mental health guide */
+#mh-directory, #mh-cost:not(:empty) {
+  display:grid; gap:.75rem; margin-block:1rem; grid-template-columns:minmax(0,1fr);
+}
+#mh-directory p[data-topic], #mh-cost:not(:empty), #mh-filter {
+  padding:1rem; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); margin:0;
+}
+#mh-filter, #mh-cost:not(:empty) { background:var(--soft); }
+#mh-directory select, #mh-cost input {
+  display:block; font:inherit; color:var(--ink); background:white; width:100%;
+  border:1px solid var(--muted); border-radius:8px; padding:.65rem; margin-top:.3rem;
+}
+#mh-filter output {display:block; margin-top:.5rem;}
+#mh-cost output {font-weight:600; color:var(--red-dark);}
+.article :focus-visible {outline:3px solid #185591; outline-offset:3px;}
+@media print {
+  #mh-filter, #mh-cost:not(:empty) {display:none;}
+  #mh-directory p[data-topic] {display:block!important; break-inside:avoid;}
+}

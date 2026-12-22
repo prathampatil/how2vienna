@@ -250,7 +250,7 @@ def layout(title, body, description="", page_class=""):
 <footer class="footer">
   <div class="footer-inner">
     <p><strong>How2Vienna</strong> — a community guide for internationals in Vienna.</p>
-    <p class="muted">General information, not legal, tax or medical advice. Rules and prices change: always check the official source linked on each page. Content last researched October 2026; site built {date.today():%d %B %Y}.</p>
+    <p class="muted">General information, not legal, tax or medical advice. Rules and prices change: always check the official source linked on each page. {"Guide reviewed 18 December 2026" if title == "Mental health resources" else "Content last researched October 2026"}; site built {date.today():%d %B %Y}.</p>
   </div>
 </footer>
 <script src="assets/search-index.js"></script>

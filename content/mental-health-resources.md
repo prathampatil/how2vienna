@@ -2,128 +2,124 @@ title: Mental health resources
 icon: 🧠
 section: Health
 order: 1
-summary: Crisis numbers, free counselling for students, free clinical psychology since 2026, and how therapy is paid for.
+summary: Find help in Vienna, book in English or German and check what you’ll pay before your first appointment.
 ---
 <callout icon="🆘" color="red_bg">
-<b>In immediate danger?</b> Call <b>144</b> (ambulance) or <b>112</b> (EU emergency).
+**Immediate danger or medical emergency?** Call [144](tel:144) for an ambulance or [112](tel:112) for emergency assistance. Give your location first. Don’t delay for insurance paperwork.
 
-<b>Psychiatric emergency in Vienna, 24/7:</b> Sozialpsychiatrischer Notdienst (PSD) <b>01 31330</b>
+**Psychiatric emergency in Vienna** · [01 31330](tel:+43131330) · [PSD Wien](https://psd-wien.at/) · 24 hours
 
-<b>Talk to someone now, 24/7:</b> Telefonseelsorge <b>142</b>
-
-[\[1\]](https://www.gesundheit.gv.at/leben/suizidpraevention/betroffene/krisentelefonnummern.html)
+**Need someone to listen?** [142](tel:142) · TelefonSeelsorge · Free, confidential telephone support around the clock. Online services have separate hours. Don’t wait for an email in an emergency.
 </callout>
 
 <callout icon="⚡" color="blue_bg">
-<b>In 30 seconds</b>
+**Where should I start?**
 
-- <b>Students:</b> free, confidential counselling at the <b>Psychologische Studierendenberatung</b> — no insurance or referral needed.
-- Since <b>January 2026</b>, <b>clinical-psychological treatment is free</b> for ÖGK/SVS/BVAEB insured people — register at [<b>psyhelp.at</b>](https://www.psyhelp.at) or <b>0800 10 02 03</b>.
-- Psychotherapy: limited fully-covered places ("Kassenplätze"), or a private therapist with a partial <b>refund (ÖGK: €33.70/session)</b>.
-- Students can apply to the <b>ÖH Psychotherapy Fund</b> for up to <b>€1,500</b>.
+- For study stress, try [free student counselling](https://www.studierendenberatung.at/en/our-services/overview).
+- For ongoing treatment, compare [funded places](#funded-treatment) and [private fees](#costs-and-insurance).
+- For support in your language, start with the [service finder](#service-finder).
+- Unsure what you need? Tell a GP what has changed and how it affects your daily life. You don’t need to choose a diagnosis first.
 </callout>
 
-# 1. Who does what? (choose the right kind of help)
+# Service finder
 
-| <b>Professional</b> | <b>What they do</b> | <b>Cost route</b> |
-| --- | --- | --- |
-| 🗣️ <b>Counsellor</b> (e.g. Studierendenberatung) | Short-term support: stress, homesickness, exams, adjustment | Free |
-| 🧠 <b>Clinical psychologist</b> (Klinische:r Psycholog:in) | Diagnosis and psychological treatment of mental disorders | <b>Free via [psyhelp.at](https://www.psyhelp.at) since 2026</b> (public insurance) |
-| 💬 <b>Psychotherapist</b> | Longer-term talk therapy (many methods) | Kassenplatz (free, waiting list) or private + partial refund |
-| 💊 <b>Psychiatrist</b> (Fachärzt:in für Psychiatrie) | Medical doctor: diagnosis, medication | Free with e-card at contracted (Kassen) doctors |
-| 🩺 <b>GP</b> (Hausärzt:in / Allgemeinmedizin) | First stop: assessment, referrals, the medical confirmation you need for psychotherapy | Free with e-card at contracted doctors |
+Choose a starting point. Check availability, fees and consultation language directly. An English website alone does not establish that appointments are available in English.
 
-# 2. Free support for students
+<div id="mh-directory">
+<p data-topic="medical"><strong>Medical care and medication.</strong> Search <a href="https://www.praxisplan.at/">Praxisplan</a> for Allgemeinmedizin (general practice) or Psychiatrie. Ask whether the doctor takes your insurance. A psychiatrist is a medical doctor who can prescribe medication.</p>
+<p data-topic="therapy"><strong>Psychological assessment and treatment.</strong> Use <a href="https://www.psychnet.at/">Psychnet</a> to find clinical psychologists. Ask whether the appointment covers assessment, treatment or both. A diagnostic report may have a separate fee.</p>
+<p data-topic="therapy"><strong>Psychotherapy.</strong> Start with the <a href="https://www.psychotherapie.at/">Austrian psychotherapy association</a>. A psychotherapist can work with you on symptoms, behaviour and relationships. Ask how you will agree on goals and review progress.</p>
+<p data-topic="language"><strong>Migration and language.</strong> Check the <a href="https://www.diakonie.at/unsere-angebote-und-einrichtungen/amike-telefon">Diakonie AMIKE telephone service</a> for current languages and times. For survivors of war or torture, contact <a href="https://www.hemayat.org/">Hemayat</a> about trauma support.</p>
+<p data-topic="student"><strong>Students.</strong> Contact the <a href="https://www.studierendenberatung.at/standorte/wien/">Vienna student counselling office</a> about exam anxiety, isolation or problems finishing a degree. Ask for an English appointment.</p>
+<p data-topic="young"><strong>Children and young adults.</strong> Before registering with <a href="https://gesundausderkrise.at/">Gesund aus der Krise</a>, check the current age limit, consent rules and places available for your district. For urgent youth support see the <a href="https://www.gesundheit.gv.at/leben/suizidpraevention/betroffene/krisentelefonnummern.html">national crisis directory</a> under Rat auf Draht.</p>
+<p data-topic="specialist"><strong>Eating disorders.</strong> Contact <a href="https://www.sowhat.at/">sowhat</a> about assessment and treatment. Ask which locations accept your age group.</p>
+<p data-topic="specialist"><strong>Substance use.</strong> <a href="https://www.suchthilfe.wien/">Suchthilfe Wien</a> lists specialist services. Ask which centre offers a first consultation.</p>
+<p data-topic="specialist"><strong>Sexuality, gender and relationships.</strong> <a href="https://www.courage-beratung.at/">COURAGE</a> offers a counselling contact for LGBTQ+ people and families.</p>
+<p data-topic="family"><strong>Supporting someone else.</strong> <a href="https://www.hpe.at/">HPE Österreich</a> supports relatives. If a friend is distressed, listen and offer to call together. In immediate danger call emergency services.</p>
+<p data-topic="insurance"><strong>No insurance.</strong> Contact <a href="https://amber-med.at/">AmberMed</a> about healthcare without insurance and ask about referral options. Confirm what is available before travelling.</p>
+</div>
 
-- <b>Psychologische Studierendenberatung Wien</b> — free and confidential; no referral or insurance needed. For students of all Austrian universities, FHs and colleges. Lederergasse 35/4, 1080 Wien · <b>+43 1 4023091</b> · book by phone or drop in.[\[2\]](https://www.studium.at/ratgeber/studieren/psychologische-studentenberatung)
-- <b>Your university's own services</b> — e.g. TU Wien has a psychological counselling and mental-health page.[\[3\]](https://www.tuwien.at/studium/student-support/psychologische-beratung-und-mentale-gesundheit)
-- <b>ÖH Psychotherapy Fund</b> — students can apply for up to <b>€1,500</b> towards therapy; you need confirmation that therapy is needed plus proof of partial insurance coverage or an agreed social rate.[\[4\]](https://www.tuwien.at/fileadmin/Assets/studium/Student_Support/Psychotherapieplatzsuche.pdf)
-- <b>Under 21?</b> <i>Gesund aus der Krise</i> offers up to <b>15 free sessions</b>; from age 14 you can register yourself at [gesundausderkrise.at](https://www.gesundausderkrise.at). Funded through June 2027.[\[5\]](https://www.sozialministerium.gv.at/Services/Aktuelles/archiv-2026/gesund-aus-de-krise.html)
+# Funded treatment
 
-# 3. Free clinical-psychological treatment (new in 2026)
+## Clinical psychology through psyhelp
 
-Since <b>late January 2026</b>, clinical-psychological treatment is a full public-insurance benefit — no paying upfront.[\[6\]](https://www.vienna.at/klinisch-psychologische-behandlung-ab-sofort-kostenlos/9952946)
-
-1. Register at [<b>psyhelp.at</b>](https://www.psyhelp.at) or call <b>0800 10 02 03</b> (free).
-2. A clearing step assesses your needs — including <b>treatment language</b>.
-3. You're matched with a psychologist near you. The first <b>10 sessions need no approval</b>.
-
-Available for people insured with <b>ÖGK, SVS or BVAEB</b> — which includes students on the ÖGK student self-insurance. Capacity is limited (about 120,700 sessions/year), so register early.[\[7\]](https://orf.at/stories/3413997/)
-
-# 4. Psychotherapy: costs and how to get a place
-
-<columns>
-<column>
-### Option A — Kassenplatz (fully covered)
-
-- Limited places, often with <b>waiting lists</b>
-- You need a <b>medical confirmation</b> that therapy is necessary (from your GP or psychiatrist)
-- In Vienna, places are coordinated via the <b>Wiener Gesellschaft für psychotherapeutische Versorgung (WGPV)</b>[\[4\]](https://www.tuwien.at/fileadmin/Assets/studium/Student_Support/Psychotherapieplatzsuche.pdf)
-</column>
-<column>
-### Option B — private therapist + refund
-
-- You pay the therapist directly, then claim a <b>refund (Kostenzuschuss)</b> — requires a diagnosed mental disorder
-- Refund per session: <b>ÖGK €33.70</b>, BVAEB €48.80, SVS €45.00
-- Ask for the full fee, cancellation rules and <b>social rates</b> before booking
-</column>
-<column>
-### Option C — lower-cost
-
-- <b>Therapists in training</b> (supervised, final stage) often charge reduced fees
-- <b>Social rates</b> by individual agreement
-- <b>ÖH fund</b> for students (see above)
-</column>
-</columns>
-
-### Where do I start?
+A **Kassenplatz** is a publicly funded treatment place. [psyhelp](https://psyhelp.at/) coordinates places for eligible ÖGK, SVS and BVAEB patients. Eligible ÖGK patients have treatment covered through this route. **SVS and BVAEB patients pay a contribution** (Selbstbehalt). Places are limited.
 
 <steps>
-In crisis? Call 01 31330 (PSD) or 144
-Student who needs to talk? Psychologische Studierendenberatung
-Ongoing symptoms? Your GP or psyhelp.at
-Want long-term therapy? Kassenplatz, or private therapist + refund
+Check eligibility with psyhelp. Mention any current insurance-funded psychotherapy or clinical psychological treatment before arranging another course.
+Take the [medical confirmation form (PDF)](https://psyhelp.at/assets/documents/aerztliche-bestaetigung-s1.pdf) to your doctor. Ask them to assess whether treatment is indicated and complete the form.
+Use the [psyhelp registration page](https://psyhelp.at/anmeldung). Submit the confirmation there. State your preferred language, travel range and accessibility needs.
+Discuss your needs with the placement team. Confirm your costs and first appointment with the assigned provider.
 </steps>
 
-# 5. Finding a therapist who speaks your language
+## Psychotherapy through a contracted provider
 
-- [<b>psyonline.at</b>](https://www.psyonline.at) — searchable directory; filter by language, district and method
-- <b>Wiener Landesverband für Psychotherapie</b> — Vienna's psychotherapy association, offers referral help
-- <b>WGPV</b> — for fully-covered places
-- <b>ÖH helpline</b> — direct referrals for students
+Contact [WGPV](https://wgpv.at/) or [VAP](https://www.vap.or.at/) about funded psychotherapy in Vienna. Ask specifically for a **Kassenplatz** with your insurer. A private opening at the same practice can cost more. Ask when a medical examination and approval are required before you start.
 
-Sources for this list: TU Wien student-support guide.[\[4\]](https://www.tuwien.at/fileadmin/Assets/studium/Student_Support/Psychotherapieplatzsuche.pdf)
+**While waiting**, ask about cancellations, groups and other districts. Agree with your GP on whom to contact if things get worse. For community psychiatric services, explore [PSD Wien](https://psd-wien.at/) and the [City of Vienna’s English guide](https://www.wien.gv.at/en/health/mental-health).
 
-### Choosing well
+# Costs and insurance
 
-1. Check the person is a <b>registered</b> psychotherapist / clinical psychologist (protected titles in Austria).
-2. Ask about method, language, availability, total cost and confidentiality.
-3. Use the first session to judge fit — it's fine to switch.
-4. For acute crises, use crisis services instead of waiting for a routine appointment.
+With a **Kostenzuschuss**, you pay the private bill first and claim a contribution if eligible. Before booking, confirm the provider, duration, examination deadline and approval rules. Keep the detailed paid invoice.
 
-# 6. Crisis and helpline numbers
+| Insurer | Individual psychotherapy examples checked 18 December 2026 |
+| --- | --- |
+| [ÖGK benefits guide (PDF)](https://www.gesundheitskasse.at/cdscontent/load?contentid=10008.748630) | €19.30 for 30 minutes or €33.70 for 60 minutes in the 2026 guide. |
+| [BVAEB treatment rules](https://www.bvaeb.at/cdscontent/?contentid=10007.840357&portal=bvaebbportal) | €29.20 from 25 minutes or €50.20 from 50 minutes. |
+| [SVS benefits guide (PDF)](https://www.svs.at/cdscontent/load?contentid=10008.763556) | Ask SVS for the current amount for your insurance category and appointment length. |
 
-| <b>Service</b> | <b>Number</b> | <b>When</b> |
-| --- | --- | --- |
-| Ambulance / EU emergency | <b>144</b> / <b>112</b> | 24/7 |
-| Sozialpsychiatrischer Notdienst (PSD Wien) — psychiatric emergencies | <b>01 31330</b> | 24/7 |
-| Kriseninterventionszentrum Wien — acute crises | <b>01 406 95 95</b> | Mon–Fri 8–17 |
-| Telefonseelsorge (phone, chat, email) | <b>142</b> | 24/7 |
-| Rat auf Draht (young people) | <b>147</b> | 24/7 |
-| Frauenhelpline (violence against women) | <b>0800 222 555</b> | 24/7 |
-| Männerberatung (men in crisis) | <b>0800 400 777</b> | 24/7 |
+**Example budget.** Four €100 visits cost €400 upfront. If €33.70 is approved for each visit, you get €134.80 back and pay €265.20 overall. A shorter session can have a different rate.
 
-Numbers from the Austrian public health portal.[\[1\]](https://www.gesundheit.gv.at/leben/suizidpraevention/betroffene/krisentelefonnummern.html)
+<div id="mh-cost"></div>
 
-# Sources
+## New arrivals and visitors
 
-- [gesundheit.gv.at: crisis phone numbers (German)](https://www.gesundheit.gv.at/leben/suizidpraevention/betroffene/krisentelefonnummern.html)
-- [vienna.at: clinical-psychological treatment now free (German)](https://www.vienna.at/klinisch-psychologische-behandlung-ab-sofort-kostenlos/9952946)
-- [ORF: clinical psychology becomes insurance benefit (German)](https://orf.at/stories/3413997/)
-- [TU Wien: finding a psychotherapy place (PDF, German)](https://www.tuwien.at/fileadmin/Assets/studium/Student_Support/Psychotherapieplatzsuche.pdf)
-- [TU Wien: psychological counselling](https://www.tuwien.at/studium/student-support/psychologische-beratung-und-mentale-gesundheit)
-- [studium.at: Psychologische Studierendenberatung (German)](https://www.studium.at/ratgeber/studieren/psychologische-studentenberatung)
-- [Sozialministerium: Gesund aus der Krise 2026 (German)](https://www.sozialministerium.gv.at/Services/Aktuelles/archiv-2026/gesund-aus-de-krise.html)
-- [City of Vienna: mental health](https://www.wien.gv.at/en/health/mental-health)
+- **Waiting for your e-card?** Ask your insurer to confirm your coverage start date and what proof the practice accepts.
+- **EHIC or travel insurance?** Check coverage for this specific visit before booking. Ask whether planned sessions or private providers are excluded.
+- **Private policy?** Ask for written approval, annual limits and any deductible. If money is tight, ask the provider for a Sozialtarif (reduced fee).
 
-<i>Last researched: October 2026. Refund amounts change — confirm with your insurer.</i>
+# Students, researchers and work
+
+[Psychological Student Counselling](https://www.studierendenberatung.at/en/our-services/overview) offers free counselling and an anonymous option. Ask about eligibility if you’re on exchange, on leave, applying or recently graduated. [TU Wien’s mental health page](https://www.tuwien.at/studium/student-support/psychologische-beratung-und-mentale-gesundheit) lists campus contacts. At other universities, ask student services for *psychologische Beratung*.
+
+For financial hardship, check [ÖH social funds](https://www.oeh.ac.at/service/sozialfonds/) before committing to private sessions. Confirm eligible expenses, evidence and deadlines. Don’t count a grant in your budget until it’s approved.
+
+**Employed PhD student or researcher?** Check both student and staff options. Ask occupational health (Arbeitsmedizin) about workload and your staff council (Betriebsrat) about workplace conflict. Ask who will receive information before sharing personal details.
+
+For practical pressures, see [housing rights](renting-and-tenant-rights.html), [work and internships](work-and-internships.html), [meeting people](meet-new-people-in-vienna.html) and [low-pressure ways to stay active](sports-outdoors-and-staying-active.html).
+
+# Booking your first visit
+
+Ask whether the session itself can be in your preferred language. If you need an interpreter, confirm who arranges and pays for one. Bring insurance details, required forms and a list of medicines. Write down what you want help with and one question you want answered.
+
+## English message
+
+> Hello, are you accepting new patients for sessions in English? I’m insured with ___. Do you have a funded place or a reduced rate? What are the waiting time, session length, first appointment fee and cancellation terms? Do I need medical confirmation or prior approval? Thank you.
+
+## German message
+
+<blockquote lang="de">Guten Tag, nehmen Sie derzeit neue Patientinnen und Patienten für Gespräche auf Englisch auf? Ich bin bei ___ versichert. Haben Sie einen Kassenplatz oder bieten Sie einen Sozialtarif an? Wie lang ist die Wartezeit und wie lange dauert eine Sitzung? Was kostet das Erstgespräch und welche Stornobedingungen gelten? Brauche ich eine ärztliche Bestätigung oder eine vorherige Bewilligung? Vielen Dank!</blockquote>
+
+**Useful terms** · Erstgespräch (first consultation), Warteliste (waiting list), Überweisung (referral), ärztliche Bestätigung (medical confirmation), Bewilligung (approval), Wahlarzt (non-contracted doctor), Verschwiegenheitspflicht (duty of confidentiality).
+
+# Privacy and common questions
+
+## Will my employer or university know?
+
+Ask the service what it records, who can see it, what appears on attendance certificates and when it must share information. Ask separately what your insurer receives for reimbursement. Anonymous counselling and an insurance claim involve different paperwork.
+
+## Can I change providers?
+
+Ask your insurer or placement team how a change affects approved sessions and waiting times before giving up an existing place. You can ask the practice how to obtain a copy of your records.
+
+## What about residence paperwork?
+
+For a specific permit or insurance requirement, ask a qualified adviser to review the exact document requested. Keep medical reports out of general email enquiries and this website’s feedback form.
+
+## Where can I find more urgent contacts?
+
+Use the [Austrian public health directory](https://www.gesundheit.gv.at/leben/suizidpraevention/betroffene/krisentelefonnummern.html) for regional crisis teams, youth services and support in cases of violence. In immediate danger call [112](tel:112).
+
+**Reviewed 18 December 2026.** Sources are linked beside each service. Many are in German. Availability, fees and eligibility can change.
+
+<script defer src="assets/mental-health.js"></script>
