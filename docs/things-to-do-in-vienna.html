@@ -49,9 +49,31 @@
 <li>Sunset on the <b>Kahlenberg</b></li>
 <li>Go to a <b>pub quiz</b> or <b>language café</b> to meet people</li>
 </ol></div>
-    <section class="feedback">
+    <section class="feedback" id="feedback">
   <h2>Something missing or wrong?</h2>
   <p>Tell us the moment you felt lost, what took longer than it should have, or what you wish someone had told you. That's how this guide decides what to cover next.</p>
+  <form class="fb-form" data-endpoint="https://script.google.com/macros/s/AKfycbzz5JtgLUW7f25ZNI7SmcngvoLLtM-S6zskkcrVPQrUYN7gf75ye4cgEq59wYe4WE95ug/exec" data-context="Things to do in Vienna" novalidate>
+    <label class="fb-field"><span>What is it about?</span>
+      <select name="topic"><option value="problem">I got stuck or had a problem in Vienna</option><option value="missing">Something is missing from the site</option><option value="wrong">Something is wrong or out of date</option><option value="idea">An idea for the site</option><option value="other">Something else</option></select></label>
+    <label class="fb-field"><span>Tell us more</span>
+      <textarea name="message" rows="5" maxlength="5000" required placeholder="What were you trying to do? What took longer than it should have? What do you wish someone had told you?"></textarea></label>
+    <label class="fb-field"><span>How long have you lived in Vienna? <span class="fb-opt">(optional)</span></span>
+      <select name="time_in_vienna"><option value="">Prefer not to say</option><option>Not in Vienna yet</option><option>Less than 3 months</option><option>3–12 months</option><option>1–3 years</option><option>More than 3 years</option></select></label>
+    <label class="fb-field"><span>Email <span class="fb-opt">(optional, only if you'd like a reply)</span></span>
+      <input type="email" name="email" maxlength="200" autocomplete="email" placeholder="you@example.com"></label>
+    <label class="fb-check"><input type="checkbox" name="contact_ok" value="yes"> You may contact me about this feedback. Without this tick, we don't keep your email.</label>
+    <label class="fb-hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    <div class="fb-actions"><button type="submit" class="btn fb-send">Send feedback</button>
+      <span class="fb-status" role="status" aria-live="polite"></span></div>
+    <p class="fb-small">Please don't include health details or document numbers. <a href="contact.html#privacy">How we handle your feedback</a></p>
+  </form>
+  <div class="fb-rate" data-context="Things to do in Vienna" data-endpoint="https://script.google.com/macros/s/AKfycbzz5JtgLUW7f25ZNI7SmcngvoLLtM-S6zskkcrVPQrUYN7gf75ye4cgEq59wYe4WE95ug/exec">
+    <span class="fb-rate-q">Or just tell us: was this page helpful?</span>
+    <button type="button" data-rating="yes">👍 Yes</button>
+    <button type="button" data-rating="partly">🤔 Partly</button>
+    <button type="button" data-rating="no">👎 No</button>
+    <span class="fb-rate-status" role="status" aria-live="polite"></span>
+  </div>
   
 </section>
     <nav class="prevnext"><a class="prev" href="meet-new-people-in-vienna.html"><span>Previous</span>Meet new people in Vienna</a><a class="next" href="culture-and-entertainment-on-a-budget.html"><span>Next</span>Culture and entertainment on a budget</a></nav>

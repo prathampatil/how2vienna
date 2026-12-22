@@ -36,7 +36,7 @@ TAGLINE = "Everything Vienna, in one place — for people who just arrived."
 SURVEY_URL = ""
 # Paste the Google Apps Script web-app URL here (see feedback/README.md) to turn on
 # the feedback forms. Every answer is then saved as a row in your Google Sheet.
-FEEDBACK_URL = ""
+FEEDBACK_URL = "https://script.google.com/macros/s/AKfycbzz5JtgLUW7f25ZNI7SmcngvoLLtM-S6zskkcrVPQrUYN7gf75ye4cgEq59wYe4WE95ug/exec"
 # Optional: an address people can write to, e.g. to ask for their feedback to be deleted.
 CONTACT_EMAIL = ""
 
