@@ -420,7 +420,7 @@ def feedback_form(context, full=False):
     <label class="fb-hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
     <div class="fb-actions"><button type="submit" class="btn fb-send">Send feedback</button>
       <span class="fb-status" role="status" aria-live="polite"></span></div>
-    <p class="fb-small">Please don't include health details or document numbers. <a href="contact.html#privacy">How we handle your feedback</a></p>
+    <p class="fb-small fb-consent"><strong>Your consent:</strong> by sending this form, you agree that How2Vienna collects and stores the information you enter, and uses it to improve this guide and, if you leave your email, to get back to you. Please don't include health details or document numbers. <a href="contact.html#privacy">How we handle your feedback</a></p>
   </form>"""
 
 
@@ -443,6 +443,7 @@ def feedback_box(context):
     <button type="button" data-rating="partly">🤔 Partly</button>
     <button type="button" data-rating="no">👎 No</button>
     <span class="fb-rate-status" role="status" aria-live="polite"></span>
+    <p class="fb-small fb-rate-note">By clicking, you agree that we store your rating and the page name.</p>
   </div>
   {survey}
 </section>"""

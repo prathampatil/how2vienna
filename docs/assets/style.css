@@ -310,3 +310,6 @@ sup.ref a:hover { background: var(--red); color: #fff; }
 .fb-off { margin: 16px 0 0; color: var(--muted); }
 .tl-short { display: none; }
 @media (max-width: 680px) { .top-link { padding: 8px 6px; font-size: .88rem; } .tl-long { display: none; } .tl-short { display: inline; } }
+
+.fb-rate-note { flex-basis: 100%; color: #d8cfc4; }
+.fb-consent { line-height: 1.5; }
