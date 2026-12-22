@@ -40,6 +40,10 @@ git add -A && git commit -m "Update bank accounts page" && git push
 
 To add a new page, create a new `.md` file in `content/` with the same header.
 
+## Feedback forms
+
+Every page has a "Was this page helpful?" box with a feedback form, and `contact.html` has the full Contact & feedback form plus the privacy note. Answers go into a Google Sheet you own. To switch it on, follow [feedback/README.md](feedback/README.md) and paste the web-app URL into `FEEDBACK_URL` at the top of `build.py`. Until then the pages show the old text box and the Contact page says the form is being set up.
+
 ## Survey link
 
 To show a survey button on every page, put your form link in `SURVEY_URL` at the top of `build.py` and rebuild the site.

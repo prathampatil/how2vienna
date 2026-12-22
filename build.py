@@ -34,6 +34,11 @@ SITE_NAME = "How2Vienna"
 TAGLINE = "Everything Vienna, in one place — for people who just arrived."
 # Paste your survey link here (e.g. a forms.gle link) to show the feedback box.
 SURVEY_URL = ""
+# Paste the Google Apps Script web-app URL here (see feedback/README.md) to turn on
+# the feedback forms. Every answer is then saved as a row in your Google Sheet.
+FEEDBACK_URL = ""
+# Optional: an address people can write to, e.g. to ask for their feedback to be deleted.
+CONTACT_EMAIL = ""
 
 SECTIONS = [
     ("Residence & paperwork", "🪪", "Permits, renewals, long-term stay and citizenship."),
@@ -312,19 +317,23 @@ def layout(title, body, description="", page_class=""):
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>How2Vienna</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="drawer">Guides</button>
+    <div class="top-actions">
+      <a class="top-link" href="contact.html"><span class="tl-long">Contact &amp; feedback</span><span class="tl-short">Contact</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="drawer">Guides</button>
+    </div>
   </div>
 </header>
 {body}
 <footer class="footer">
   <div class="footer-inner">
-    <p><strong>How2Vienna</strong> — a community guide for internationals in Vienna.</p>
+    <p><strong>How2Vienna</strong> — a community guide for internationals in Vienna. <a href="contact.html">Contact &amp; feedback</a> · <a href="contact.html#privacy">Privacy</a></p>
     <p class="muted">General information, not legal, tax or medical advice. Rules and prices change: always check the official source linked on each page. {"Guide reviewed 18 December 2026" if title == "Mental health resources" else "Content last researched October 2026"}; site built {date.today():%d %B %Y}.</p>
   </div>
 </footer>
 <script src="assets/search-index.js"></script>
 {'<script src="assets/facts.js"></script>' if title == SITE_NAME else ""}
 <script src="assets/site.js"></script>
+<script src="assets/feedback.js"></script>
 </body>
 </html>
 """
@@ -373,23 +382,113 @@ def page_html(p, pages, by_slug):
       <p class="lede">{esc(p.get("summary", ""))}</p>
     </header>
     <div class="prose">{content}</div>
-    {feedback_box()}
+    {feedback_box(p["title"])}
     {pn}
   </main>
 </div>"""
     return layout(p["title"], body, p.get("summary", ""), "is-article")
 
 
-def feedback_box():
-    if SURVEY_URL:
-        action = f'<a class="btn" href="{esc(SURVEY_URL)}" target="_blank" rel="noopener">Take the 5-minute survey</a>'
-    else:
-        action = ""
-    return f"""<section class="feedback">
+TOPICS = [
+    ("problem", "I got stuck or had a problem in Vienna"),
+    ("missing", "Something is missing from the site"),
+    ("wrong", "Something is wrong or out of date"),
+    ("idea", "An idea for the site"),
+    ("other", "Something else"),
+]
+TIME_IN_VIENNA = ["Not in Vienna yet", "Less than 3 months", "3–12 months", "1–3 years", "More than 3 years"]
+
+
+def feedback_form(context, full=False):
+    """The feedback form. `context` names the page it was sent from."""
+    topics = "".join(f'<option value="{v}">{esc(t)}</option>' for v, t in TOPICS)
+    times = "".join(f'<option>{esc(t)}</option>' for t in TIME_IN_VIENNA)
+    uid = "c" if full else "p"
+    hardest = f"""
+    <label class="fb-field"><span>What has been the hardest part of settling in Vienna so far? <span class="fb-opt">(optional)</span></span>
+      <textarea name="hardest" rows="3" maxlength="3000" placeholder="Paperwork, finding a flat, making friends, the language, a doctor…"></textarea></label>""" if full else ""
+    return f"""<form class="fb-form" data-endpoint="{esc(FEEDBACK_URL)}" data-context="{esc(context)}" novalidate>
+    <label class="fb-field"><span>What is it about?</span>
+      <select name="topic">{topics}</select></label>
+    <label class="fb-field"><span>Tell us more</span>
+      <textarea name="message" rows="5" maxlength="5000" required placeholder="What were you trying to do? What took longer than it should have? What do you wish someone had told you?"></textarea></label>{hardest}
+    <label class="fb-field"><span>How long have you lived in Vienna? <span class="fb-opt">(optional)</span></span>
+      <select name="time_in_vienna"><option value="">Prefer not to say</option>{times}</select></label>
+    <label class="fb-field"><span>Email <span class="fb-opt">(optional, only if you'd like a reply)</span></span>
+      <input type="email" name="email" maxlength="200" autocomplete="email" placeholder="you@example.com"></label>
+    <label class="fb-check"><input type="checkbox" name="contact_ok" value="yes"> You may contact me about this feedback. Without this tick, we don't keep your email.</label>
+    <label class="fb-hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    <div class="fb-actions"><button type="submit" class="btn fb-send">Send feedback</button>
+      <span class="fb-status" role="status" aria-live="polite"></span></div>
+    <p class="fb-small">Please don't include health details or document numbers. <a href="contact.html#privacy">How we handle your feedback</a></p>
+  </form>"""
+
+
+def feedback_box(context):
+    survey = (f'<a class="btn btn-ghost" href="{esc(SURVEY_URL)}" target="_blank" rel="noopener">Take the 5-minute survey</a>'
+              if SURVEY_URL else "")
+    if not FEEDBACK_URL:
+        return f"""<section class="feedback">
   <h2>Something missing or wrong?</h2>
   <p>Tell us the moment you felt lost, what took longer than it should have, or what you wish someone had told you. That's how this guide decides what to cover next.</p>
-  {action}
+  {survey}
 </section>"""
+    return f"""<section class="feedback" id="feedback">
+  <h2>Was this page helpful?</h2>
+  <div class="fb-rate" data-context="{esc(context)}" data-endpoint="{esc(FEEDBACK_URL)}">
+    <button type="button" data-rating="yes">👍 Yes</button>
+    <button type="button" data-rating="partly">🤔 Partly</button>
+    <button type="button" data-rating="no">👎 No</button>
+    <span class="fb-rate-status" role="status" aria-live="polite"></span>
+  </div>
+  <details class="fb-more">
+    <summary>Something missing, wrong or confusing? Tell us</summary>
+    <p>Tell us the moment you felt lost, what took longer than it should have, or what you wish someone had told you. That's how this guide decides what to cover next.</p>
+    {feedback_form(context)}
+  </details>
+  {survey}
+</section>"""
+
+
+def contact_html():
+    mail = (f' You can also write to <a href="mailto:{esc(CONTACT_EMAIL)}">{esc(CONTACT_EMAIL)}</a>.'
+            if CONTACT_EMAIL else "")
+    delete = (f'email <a href="mailto:{esc(CONTACT_EMAIL)}">{esc(CONTACT_EMAIL)}</a>'
+              if CONTACT_EMAIL else 'send a message through this form with the word "delete", the date you wrote and what you wrote about')
+    if FEEDBACK_URL:
+        form = feedback_form("Contact page", full=True)
+    else:
+        form = '<p class="fb-off">The feedback form is being set up. Please check back soon.</p>'
+    survey = (f'<p>Have 5 minutes? <a href="{esc(SURVEY_URL)}" target="_blank" rel="noopener">Take our survey</a>.</p>'
+              if SURVEY_URL else "")
+    body = f"""
+<main id="main" class="contact-page">
+  <div class="wrap narrow">
+    <div class="crumbs"><a href="index.html">Home</a> <span class='sep'>/</span> <span>Contact &amp; feedback</span></div>
+    <header class="article-head">
+      <span class="article-icon" aria-hidden="true">💬</span>
+      <h1>Contact &amp; feedback</h1>
+      <p class="lede">How2Vienna is built by and for people new to Vienna. Your stories decide what we write next.</p>
+    </header>
+    <div class="prose">
+      <p>Tell us anything: a page that confused you, something that's out of date, a problem you hit in Vienna that no guide covers, or an idea. Small things count too, like the form you didn't understand or the office that sent you somewhere else.{mail}</p>
+      {survey}
+      <div class="contact-card">{form}</div>
+
+      <h2 id="privacy">How we handle your feedback</h2>
+      <ul>
+        <li><strong>What we store:</strong> what you type in the form, the page you sent it from, and the date and time. If you rate a page, we store the rating and the page.</li>
+        <li><strong>Email:</strong> optional. We keep it only if you tick “You may contact me”, and only use it to reply about your feedback.</li>
+        <li><strong>What we don't store:</strong> your IP address. The form sets no cookies and uses no tracking.</li>
+        <li><strong>Where it goes:</strong> into a Google Sheet that only the How2Vienna team can open. Google stores this data for us, and its servers may be outside the EU.</li>
+        <li><strong>What we use it for:</strong> to fix and extend this guide. We may quote feedback without names when we explain changes.</li>
+        <li><strong>Deleting it:</strong> to have your feedback removed, {delete}.</li>
+      </ul>
+      <p>Please don't send health details, document or account numbers through the form.</p>
+    </div>
+  </div>
+</main>"""
+    return layout("Contact & feedback", body, "Send feedback, report a problem or suggest a topic for How2Vienna.", "is-contact")
 
 
 def reading_order(pages):
@@ -479,7 +578,7 @@ def index_html(pages, by_slug):
 
   <div class="wrap">
     {"".join(sections)}
-    {feedback_box()}
+    {feedback_box("Home page")}
   </div>
 </main>"""
     return layout(SITE_NAME, body, TAGLINE, "is-home")
@@ -511,6 +610,7 @@ def main():
         shutil.copy(f, OUT / "assets" / f.name)
     (OUT / ".nojekyll").write_text("")
     (OUT / "index.html").write_text(index_html(pages, by_slug), encoding="utf-8")
+    (OUT / "contact.html").write_text(contact_html(), encoding="utf-8")
     for p in pages:
         (OUT / f'{p["slug"]}.html').write_text(page_html(p, pages, by_slug), encoding="utf-8")
     (OUT / "assets" / "search-index.js").write_text(search_index(pages, by_slug), encoding="utf-8")
