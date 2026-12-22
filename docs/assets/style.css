@@ -276,7 +276,8 @@ sup.ref a:hover { background: var(--red); color: #fff; }
 .top-actions { display: flex; align-items: center; gap: 10px; }
 .top-link { font-weight: 600; font-size: .9rem; color: var(--ink-2); text-decoration: none; padding: 8px 12px; border-radius: 999px; }
 .top-link:hover { background: var(--soft); color: var(--red); }
-.fb-rate { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 6px; }
+.fb-rate { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 22px 0 6px; padding-top: 16px; border-top: 1px solid #3d3833; }
+.fb-rate-q { color: #d8cfc4; font-size: .95rem; margin-right: 4px; }
 .fb-rate button { font: 600 .95rem var(--sans); background: #2c2926; color: #fff; border: 1px solid #4a4540; padding: 9px 16px; border-radius: 999px; cursor: pointer; }
 .fb-rate button:hover:not(:disabled) { border-color: var(--red); }
 .fb-rate button:disabled { opacity: .5; cursor: default; }

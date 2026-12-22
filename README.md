@@ -42,7 +42,7 @@ To add a new page, create a new `.md` file in `content/` with the same header.
 
 ## Feedback forms
 
-Every page has a "Was this page helpful?" box with a feedback form, and `contact.html` has the full Contact & feedback form plus the privacy note. Answers go into a Google Sheet you own. To switch it on, follow [feedback/README.md](feedback/README.md) and paste the web-app URL into `FEEDBACK_URL` at the top of `build.py`. Until then the pages show the old text box and the Contact page says the form is being set up.
+The "Something missing or wrong?" box on every page holds the feedback form and a quick "Was this page helpful?" rating, and `contact.html` has the full Contact & feedback form plus the privacy note. Answers go into a Google Sheet you own. To switch it on, follow [feedback/README.md](feedback/README.md) and paste the web-app URL into `FEEDBACK_URL` at the top of `build.py`. Until then the pages show the old text box and the Contact page says the form is being set up.
 
 ## Survey link
 

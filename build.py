@@ -434,18 +434,16 @@ def feedback_box(context):
   {survey}
 </section>"""
     return f"""<section class="feedback" id="feedback">
-  <h2>Was this page helpful?</h2>
+  <h2>Something missing or wrong?</h2>
+  <p>Tell us the moment you felt lost, what took longer than it should have, or what you wish someone had told you. That's how this guide decides what to cover next.</p>
+  {feedback_form(context)}
   <div class="fb-rate" data-context="{esc(context)}" data-endpoint="{esc(FEEDBACK_URL)}">
+    <span class="fb-rate-q">Or just tell us: was this page helpful?</span>
     <button type="button" data-rating="yes">👍 Yes</button>
     <button type="button" data-rating="partly">🤔 Partly</button>
     <button type="button" data-rating="no">👎 No</button>
     <span class="fb-rate-status" role="status" aria-live="polite"></span>
   </div>
-  <details class="fb-more">
-    <summary>Something missing, wrong or confusing? Tell us</summary>
-    <p>Tell us the moment you felt lost, what took longer than it should have, or what you wish someone had told you. That's how this guide decides what to cover next.</p>
-    {feedback_form(context)}
-  </details>
   {survey}
 </section>"""
 

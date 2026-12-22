@@ -34,14 +34,11 @@
         send(endpoint, { kind: "rating", rating: rating, context: box.getAttribute("data-context") })
           .then(function () {
             remember(key);
-            status.textContent = rating === "yes" ? "Thanks! Anything we could still add?" : "Thanks. What was missing or confusing?";
-            var more = box.parentNode.querySelector("details.fb-more");
-            if (more && rating !== "yes") {
-              more.open = true;
-              var sel = more.querySelector("select[name=topic]");
-              if (sel) sel.value = "missing";
-              var ta = more.querySelector("textarea[name=message]");
-              if (ta) ta.focus();
+            status.textContent = rating === "yes" ? "Thanks!" : "Thanks. What was missing? Tell us in the form above.";
+            var form = box.parentNode.querySelector("form.fb-form");
+            if (form && rating !== "yes" && form.elements.message) {
+              form.elements.topic.value = "missing";
+              form.elements.message.focus();
             }
           })
           .catch(function () {

@@ -1,6 +1,6 @@
 # Feedback: setup and use
 
-Every page of the site has a **"Was this page helpful?"** box with a form, and there is a full **Contact & feedback** page (`contact.html`). Answers are saved as rows in a Google Sheet that you own. Nothing is stored on GitHub.
+The **"Something missing or wrong?"** box on every page holds the feedback form and a quick "Was this page helpful?" rating, and there is a full **Contact & feedback** page (`contact.html`). Answers are saved as rows in a Google Sheet that you own. Nothing is stored on GitHub.
 
 ## Turn it on (about 5 minutes, once)
 
