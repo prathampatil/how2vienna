@@ -114,7 +114,7 @@ The city hospitals are run by the **Wiener Gesundheitsverbund (WIGEV)**. All of 
 
 - **Notaufnahme (emergency department):** for serious, acute problems. Open 24 hours.
 - **Erstversorgungsambulanz (EVA):** a first-care unit in front of the emergency department for people who arrive without an appointment and aren't in danger. Staff check what treatment you need. In more serious cases they send you straight to the emergency department.[\[21\]](https://klinik-donaustadt.gesundheitsverbund.at/?p=15109)
-- **Ambulanz (specialist outpatient clinic):** mostly by appointment and on weekday mornings. Book through your doctor or 1450.
+- **Ambulanz (specialist outpatient clinic):** mostly by appointment and during weekday daytime hours (AKH: Mon–Fri 8:00–15:00). Book through your doctor or 1450.
 
 ### First-care unit (EVA) hours
 
