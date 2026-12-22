@@ -10,6 +10,7 @@ Extra blocks supported in the Markdown:
   <columns><column> ... </column></columns>          side-by-side columns
   <steps> one step per line </steps>                 numbered flow
   <children />                                       cards for sub-pages
+  <facts> :: icon Title / text / → slug </facts>     "Did you know?" facts
   - [ ] item                                         checklist item
 
 Usage:  python3 build.py
@@ -39,7 +40,7 @@ SECTIONS = [
     ("Housing", "🏠", "Finding a place, your rights as a tenant, and picking a district."),
     ("Work & money", "💼", "Jobs, internships, bank accounts and taxes."),
     ("Daily life", "🚇", "Getting around, phone plans and where to shop."),
-    ("Health", "🧠", "Mental health support and how care is paid for."),
+    ("Health", "🩺", "Doctors, pharmacies, hospitals, refunds and mental health support."),
     ("Social life", "🤝", "Meeting people, culture, sport, food and the seasons."),
 ]
 
@@ -72,6 +73,54 @@ def load_pages():
         meta["body"] = body
         pages.append(meta)
     return pages
+
+
+# ---------------------------------------------------------------- facts
+
+FACTS_PAGE = "did-you-know"
+
+
+def parse_facts(body):
+    """Facts live in a <facts> block: each starts with ':: icon Title',
+    then Markdown text, and optionally '→ slug' for a related guide."""
+    m = re.search(r"<facts>\n(.*?)\n</facts>", body, re.S)
+    if not m:
+        return []
+    facts = []
+    for chunk in re.split(r"^:: ", m.group(1), flags=re.M):
+        chunk = chunk.strip()
+        if not chunk:
+            continue
+        head, _, rest = chunk.partition("\n")
+        icon, _, title = head.strip().partition(" ")
+        link = None
+        lines = []
+        for line in rest.splitlines():
+            if line.startswith("→ "):
+                link = line[2:].strip()
+            else:
+                lines.append(line)
+        facts.append({"icon": icon, "title": title.strip(), "md": "\n".join(lines).strip(), "link": link})
+    return facts
+
+
+def fact_html(md_text):
+    out = markdown.markdown(md_text, extensions=MD_EXT)
+    out = re.sub(r'<a href="([^"]+)">\[(\d+)\]</a>',
+                 r'<sup class="ref"><a href="\1" title="Source \2">\2</a></sup>', out)
+    return re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', out)
+
+
+def facts_for_home(pages_by_slug):
+    page = pages_by_slug.get(FACTS_PAGE)
+    if not page:
+        return []
+    items = []
+    for i, f in enumerate(parse_facts(page["body"]), 1):
+        text = fact_html(f["md"])
+        text = re.sub(r'<sup class="ref">.*?</sup>', "", text)
+        items.append({"i": f["icon"], "t": f["title"], "h": text, "u": f"{FACTS_PAGE}.html#fact-{i}"})
+    return items
 
 
 # ---------------------------------------------------------------- rendering
@@ -135,6 +184,26 @@ class Renderer:
             return self.slot(f'<ol class="flow">{lis}</ol>')
 
         text = steps.sub(flow, text)
+
+        if "<facts>" in text:
+            facts = parse_facts(text)
+
+            def grid(_m):
+                cards = []
+                for i, f in enumerate(facts, 1):
+                    more = ""
+                    rel = self.pages_by_slug.get(f["link"]) if f["link"] else None
+                    if rel:
+                        more = (f'<a class="fact-more" href="{rel["slug"]}.html">'
+                                f'Related guide: {esc(rel["title"])} →</a>')
+                    cards.append(
+                        f'<article class="fact" id="fact-{i}">'
+                        f'<span class="fact-i" aria-hidden="true">{f["icon"]}</span>'
+                        f'<h3 class="fact-t">{esc(f["title"])}</h3>'
+                        f'<div class="fact-b">{markdown.markdown(f["md"], extensions=MD_EXT)}</div>{more}</article>')
+                return self.slot('<div class="facts">' + "".join(cards) + "</div>")
+
+            text = re.sub(r"<facts>\n.*?\n</facts>", grid, text, flags=re.S)
         text = text.replace("<children />", self.slot(self.children_cards()))
         return text
 
@@ -254,6 +323,7 @@ def layout(title, body, description="", page_class=""):
   </div>
 </footer>
 <script src="assets/search-index.js"></script>
+{'<script src="assets/facts.js"></script>' if title == SITE_NAME else ""}
 <script src="assets/site.js"></script>
 </body>
 </html>
@@ -334,6 +404,28 @@ def reading_order(pages):
     return order
 
 
+def did_you_know_box(by_slug):
+    facts = facts_for_home(by_slug)
+    if not facts:
+        return ""
+    f = facts[0]
+    return f"""
+  <section class="dyk" aria-labelledby="dyk-h">
+    <div class="wrap">
+      <div class="dyk-card">
+        <div class="dyk-top"><h2 id="dyk-h">Did you know?</h2>
+          <button type="button" class="dyk-next" id="dyk-next" hidden>Another one ↻</button></div>
+        <div id="dyk-fact" aria-live="polite">
+          <p class="dyk-title"><span aria-hidden="true">{f["i"]}</span> {esc(f["t"])}</p>
+          <div class="dyk-text">{f["h"]}</div>
+          <a class="dyk-more" href="{f["u"]}">Read more</a>
+        </div>
+        <a class="dyk-all" href="{FACTS_PAGE}.html">All {len(facts)} facts →</a>
+      </div>
+    </div>
+  </section>"""
+
+
 def index_html(pages, by_slug):
     sections = []
     for name, icon, blurb in SECTIONS:
@@ -383,6 +475,7 @@ def index_html(pages, by_slug):
       <ol class="steps-grid">{steps}</ol>
     </div>
   </section>
+{did_you_know_box(by_slug)}
 
   <div class="wrap">
     {"".join(sections)}
@@ -398,6 +491,7 @@ def search_index(pages, by_slug):
         text = re.sub(r"<[^>]+>", " ", p["body"])
         text = re.sub(r"\[\\\[\d+\\\]\]\([^)]*\)", " ", text)
         text = re.sub(r"\]\([^)]*\)", "]", text)
+        text = re.sub(r"^(::|→) ?", " ", text, flags=re.M)
         text = re.sub(r"[#|*\-\[\]`>]+", " ", text)
         text = re.sub(r"\s+", " ", text).strip()
         items.append({"t": p["title"], "u": f'{p["slug"]}.html', "i": p.get("icon", ""),
@@ -420,6 +514,8 @@ def main():
     for p in pages:
         (OUT / f'{p["slug"]}.html').write_text(page_html(p, pages, by_slug), encoding="utf-8")
     (OUT / "assets" / "search-index.js").write_text(search_index(pages, by_slug), encoding="utf-8")
+    (OUT / "assets" / "facts.js").write_text(
+        "window.H2V_FACTS=" + json.dumps(facts_for_home(by_slug), ensure_ascii=False) + ";", encoding="utf-8")
     print(f"Built {len(pages)} pages + home into {OUT}")
 
 

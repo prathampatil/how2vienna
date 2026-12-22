@@ -90,3 +90,24 @@
     if (!e.target.closest(".search")) box.hidden = true;
   });
 })();
+
+// "Did you know?" on the home page: one random fact at a time.
+(function () {
+  var facts = window.H2V_FACTS || [];
+  var box = document.getElementById("dyk-fact");
+  var btn = document.getElementById("dyk-next");
+  if (!box || !btn || facts.length < 2) return;
+  var last = -1;
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function show() {
+    var i;
+    do { i = Math.floor(Math.random() * facts.length); } while (i === last);
+    last = i;
+    var f = facts[i];
+    box.innerHTML = '<p class="dyk-title"><span aria-hidden="true">' + f.i + "</span> " + esc(f.t) + "</p>" +
+      '<div class="dyk-text">' + f.h + '</div><a class="dyk-more" href="' + f.u + '">Read more</a>';
+  }
+  btn.hidden = false;
+  btn.addEventListener("click", show);
+  show();
+})();

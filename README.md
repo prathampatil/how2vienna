@@ -29,6 +29,7 @@ docs/      the built website that GitHub Pages serves (don't edit by hand)
    - `<steps>` with one step per line, closed by `</steps>`, makes a numbered flow.
    - `<children />` shows cards for the sub-pages.
    - `- [ ] item` makes a checklist item.
+   - `<facts> … </facts>` (used on `did-you-know.md`) holds the "Did you know?" facts. Start each fact with a line `:: 💡 Title`, then the text, and optionally a line `→ page-slug` for a related guide. The home page shows one of these at random, so a new fact appears there automatically after you rebuild.
 4. Rebuild the site and commit:
 
 ```bash
