@@ -1,32 +1,47 @@
 # Feedback: setup and use
 
-The **"Something missing or wrong?"** box at the bottom of every page has a **Tell us** button. It opens a Notion form, and every answer becomes a row in the **Website feedback** database in Notion (under "How2Vienna things to do"). There's nothing to host and no code to run.
+Every page of the site has a **"Was this page helpful?"** box with a form, and there is a full **Contact & feedback** page (`contact.html`). Answers are saved as rows in a Google Sheet that you own. Nothing is stored on GitHub.
 
-## Turn it on (about 3 minutes, once, in the Notion app)
+## Turn it on (about 5 minutes, once)
 
-1. Open the **Website feedback** database in Notion and click the **Something missing or wrong?** form tab.
-2. **Add the questions.** The form starts with only the main text question. Click **+ Add question** and pick each of these existing properties, in this order:
-   - What is it about?
-   - Which page were you on?
-   - Hardest part of settling in Vienna
-   - How long have you lived in Vienna?
-   - Email
-   - You may contact me about this feedback
+1. Create a new Google Sheet, for example "How2Vienna feedback".
+2. In the Sheet, open **Extensions → Apps Script**. Delete the sample code and paste in everything from [`Code.gs`](Code.gs). Click **Save**.
+3. In the function menu at the top, choose **setup** and click **Run**. Google asks you to authorise the script for your own Sheet: allow it. A **Feedback** tab with column headings appears.
+4. Click **Deploy → New deployment**. Under *Select type*, choose **Web app**:
+   - *Execute as:* **Me**
+   - *Who has access:* **Anyone**
+   Click **Deploy** and copy the **Web app URL** (it ends in `/exec`).
+5. Put that URL in `FEEDBACK_URL` at the top of `build.py`, run `python3 build.py`, then commit and push.
 
-   Mark **"What's missing, wrong or confusing?"** as required. Leave the others optional.
-3. **Make it public.** Click **Share form** and set it to **Anyone with the link**. Keep submissions anonymous so visitors don't need a Notion account.
-4. Copy the form link and paste it into `FEEDBACK_FORM_URL` at the top of `build.py`. Then run `python3 build.py`, commit and push.
+"Anyone" means anyone can *send* a row to the Sheet. Nobody can read the Sheet unless you share it.
 
-Until step 4, the box shows the same text as before, with no button.
+Optional:
+- In `Code.gs`, set `NOTIFY_EMAIL` to get an email for every written message, then use **Deploy → Manage deployments → Edit → New version**.
+- In `build.py`, set `CONTACT_EMAIL` so people have an address for questions and deletion requests.
 
-## Working with the feedback
+If you change `Code.gs` later, publish it as a new version of the same deployment (**Manage deployments → Edit → Version: New version**) so the URL stays the same.
 
-- **Inbox** view: new answers arrive under **New**. Drag a card to **Read**, **Done** or **Not actionable**, and write in **Notes**.
-- **By page** view: a chart of how much feedback each page gets and what kind.
-- Filter **What is it about? = Got stuck or had a problem in Vienna** and read the **Hardest part of settling in Vienna** column. These answers are the best source of new pages, because they show problems people didn't know to ask about.
-- Ask Claude to read the database through the Notion connection and summarise the main themes.
-- In Notion you can also switch on a notification for new form responses.
+## What lands in the Sheet
+
+| Column | What it holds |
+| --- | --- |
+| Received | Date and time |
+| Kind | `Rating` (a thumbs click) or `Feedback` (a written message) |
+| Rating | Yes / Partly / No |
+| Topic | Got stuck / problem in Vienna, Something missing, Wrong or out of date, Idea, Other |
+| Message | What they wrote |
+| Hardest part of settling in | Only asked on the Contact page |
+| Time in Vienna | Optional |
+| Email (only with consent) | Kept only if they ticked "You may contact me" |
+| Page, Page title, Sent from | Where they were |
+| Status, Notes | For you: mark rows as New / Read / Done and add notes |
+
+## Using the feedback
+
+- Filter **Kind = Rating** and count Yes/Partly/No per page to see which guides need work.
+- Filter **Topic = Got stuck / problem in Vienna** and the **Hardest part** column to find problems people didn't know to ask about. These are the best ideas for new pages.
+- Share the Sheet with Claude through the Google Sheets connector and ask for a summary, or for themes across all messages.
 
 ## Privacy
 
-The box has a "How we use your feedback" note: answers are stored in Notion and seen only by the team, no account or name is needed, email is optional, and people can ask for deletion. Delete a row when someone asks. This is general information, not legal advice.
+The Contact page explains what is stored (no IP addresses, no cookies, email only with consent) and that Google hosts the data. Delete a row when someone asks you to. This is general information, not legal advice.

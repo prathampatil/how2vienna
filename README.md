@@ -40,9 +40,9 @@ git add -A && git commit -m "Update bank accounts page" && git push
 
 To add a new page, create a new `.md` file in `content/` with the same header.
 
-## Feedback
+## Feedback forms
 
-The "Something missing or wrong?" box on every page gets a **Tell us** button that opens a Notion form. Answers land in the **Website feedback** database in Notion. To switch it on, follow [feedback/README.md](feedback/README.md) and paste the form's public link into `FEEDBACK_FORM_URL` at the top of `build.py`.
+Every page has a "Was this page helpful?" box with a feedback form, and `contact.html` has the full Contact & feedback form plus the privacy note. Answers go into a Google Sheet you own. To switch it on, follow [feedback/README.md](feedback/README.md) and paste the web-app URL into `FEEDBACK_URL` at the top of `build.py`. Until then the pages show the old text box and the Contact page says the form is being set up.
 
 ## Survey link
 
