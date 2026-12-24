@@ -120,6 +120,76 @@ This applies if your flat has its own gas boiler (<b>Therme</b>) or water heater
 - <b>Cost:</b> regular sweeping is part of the building's operating costs (Betriebskosten), so you normally don't pay at the door.[\[21\]](https://www.jusline.at/gesetz/mrg/paragraf/21) If someone asks for cash, check with your property manager first.
 - <b>Not the same as the boiler service:</b> the sweep's visit doesn't replace your Thermenwartung.
 
+### Airing the flat and mould (Schimmel)
+
+- <b>Prevent it:</b> open the windows wide for 5–10 minutes several times a day, also in winter, and heat every room a little.[\[22\]](https://www.vienna.at/vorsicht-schimmel-was-du-als-mieter-in-wien-tun-kannst-und-wer-haftet/9717203)
+- <b>If it appears:</b> tell the landlord in writing straight away and take dated photos.
+- <b>Who pays:</b> surface mould that normal heating and airing would have prevented is yours to remove. If the cause is in the building itself, the landlord has to fix it.
+- <b>If you disagree about the cause,</b> it usually takes an expert report. You may be entitled to lower rent when the mould isn't your fault, but get advice before you pay less. A safer step is to state in writing that you pay "unter Vorbehalt" (reserving the right to claim money back).[\[23\]](https://wien.arbeiterkammer.at/beratung/wohnen/miete/reparatur/Schimmel-in-der-Wohnung.html)
+
+### Small repairs: you or the landlord?
+
+| <b>Usually you</b> | <b>Usually the landlord</b> |
+| --- | --- |
+| Light bulbs, tap washers, shower hose and shower head | Burst pipes, damp walls, gas leaks, dangerous wiring |
+| Cleaning and looking after windows, drains and fittings | Roof, façade, stairwell, lift, shared pipes |
+| Servicing the boiler | Repairing or replacing a boiler rented with the flat |
+
+- <b>It depends on your flat type.</b> In full-MRG flats the landlord must fix things <i>inside</i> the flat only if there is serious building damage, a real health risk or a broken rented boiler. In cooperative flats (Genossenschaft) the cooperative does almost all repairs. In partial-MRG flats, check your contract.[\[24\]](https://wien.arbeiterkammer.at/beratung/wohnen/miete/reparatur/Erhaltungspflicht_des_Vermieters.html)
+- <b>Always report serious damage at once.</b> If you wait and it gets worse, you can be liable for the extra damage.
+
+### Ask before you change the flat
+
+- <b>No permission needed:</b> painting, wallpaper and other small changes. Normal drill holes for shelves count as ordinary wear.
+- <b>Ask in writing first:</b> anything major, such as new pipes, moving walls, a new bathroom or a fixed air conditioner with an outdoor unit.
+- <b>The two-month rule:</b> in full-MRG and cooperative flats, no answer within 2 months counts as a yes. The landlord can make some approvals conditional on you undoing the change when you leave.[\[25\]](https://wien.arbeiterkammer.at/beratung/wohnen/miete/reparatur/Veraenderung_der_Wohnung.html)
+
+### Letting the landlord in
+
+- You must allow access for an <b>important reason</b>, such as repairs, meter readings or a justified inspection.[\[26\]](https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40080531/NOR40080531.html)
+- Visits are normally announced <b>1–2 weeks ahead</b> and arranged with you. Emergencies such as a burst pipe are the exception.[\[27\]](https://wien.arbeiterkammer.at/beratung/wohnen/miete/einzug/Rechte_und_Pflichten_aus_dem_Mietvertrag.html)
+- Surprise visits "just to check" are not something you have to accept.
+
+### Waste sorting and bulky waste
+
+| <b>Waste</b> | <b>Where it goes</b> |
+| --- | --- |
+| Plastic and metal packaging, drink cartons | Yellow bin (Gelbe Tonne) |
+| Paper and flattened cardboard | Paper bin with the red lid |
+| Clear glass / coloured glass | White-lid bin / green-lid bin |
+| Bottles and cans with the deposit logo | Back to the supermarket |
+| Everything else that can't be recycled | Residual waste (Restmüll) |
+| Furniture, appliances, paint, batteries | A city <b>Mistplatz</b>, free in household amounts |
+
+- <b>Never leave furniture by the bins, in the stairwell or on the street.</b> Dumping bulky waste costs from <b>€600</b>.[\[28\]](https://www.wien.gv.at/kontakt/ma48-sauberkeitskampagne2026)
+- <b>Not sure?</b> Call the Misttelefon on 01 546 48 (Mon–Fri 8:00–18:00) or use the 48er app.[\[29\]](https://www.wien.gv.at/umwelt/ma48/beratung/muelltrennung/)
+
+### Quiet hours (Ruhezeiten)
+
+- <b>After 22:00</b> and on <b>Sundays and public holidays</b>, avoid loud music, instruments, drilling and slamming doors.
+- <b>Your own building may be stricter,</b> for example with a midday break. Read the Hausordnung in your contract or on the noticeboard.
+- <b>Having a party?</b> Put up a short note at the entrance a few days before. It helps, but it doesn't cancel the quiet hours.
+- <b>Laundry room:</b> use it only at the posted times.[\[8\]](https://www.wien.gv.at/en/housing/house-rules)
+
+### Pets
+
+- <b>Small caged animals</b> such as hamsters, fish or birds can't be banned by a standard contract clause.[\[30\]](https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/inhaltskontrolle-von-mietvertragsklauseln/)
+- <b>Dogs and cats:</b> a clear ban in the contract can be valid. If the contract says nothing, common pets are usually allowed.[\[31\]](https://www.forum-media.at/news/Recht-Steuern/Wohnrecht/Zum-Verbot-der-Hundehaltung-in-Mietwohnungen) If it says "only with permission", ask Mieterhilfe: the Supreme Court has struck down such a blanket clause.
+- <b>If you get a dog in Vienna, you must:</b>
+    - take the dog-owner course (Sachkundekurs) first, unless you've had a dog in the past two years
+    - register for the dog tax within <b>14 days</b>
+    - have the dog chipped and registered within a month
+    - hold liability insurance of at least <b>€725,000</b>[\[32\]](https://www.wien.gv.at/pdf/ma60/hundehaltung.pdf)
+- <b>Dog tax:</b> <b>€120 a year</b> per dog from January 2027 (€72 for the first dog in 2026). Some breeds cost more and need a dog licence.[\[33\]](https://wien.orf.at/stories/3382222/)
+
+### The yearly operating-cost bill (Betriebskostenabrechnung)
+
+- <b>What it is:</b> you pay a flat monthly amount, and once a year it is compared with the real costs. You then get money back or pay the difference.
+- <b>When:</b> in full-MRG and cooperative flats, by <b>30 June</b> for the year before. The difference is due with the second rent payment after that.
+- <b>Check it:</b> you can look at the receipts. If something seems wrong, the Schlichtungsstelle can review the bill.
+- <b>Other flats:</b> there is no legal deadline or fixed list of costs, so what your contract says decides.[\[34\]](https://wien.arbeiterkammer.at/beratung/wohnen/miete/betriebskosten/Betriebskosten.html)
+- <b>Just moved in?</b> In full-MRG flats, whoever is the tenant when the difference falls due pays it or gets it, even for months before they lived there.[\[35\]](https://www.wko.at/wirtschaftsrecht/betriebskosten-oeffentliche-abgaben-besondere-aufwendungen) Keep some money aside in summer.
+
 # 5. Before you sign — checklist
 
 - [ ] <b>View the flat</b> in person (or via someone you trust). Never pay before seeing it and having a contract.
@@ -133,7 +203,17 @@ This applies if your flat has its own gas boiler (<b>Therme</b>) or water heater
 - [ ] <b>Handover protocol</b> (Übergabeprotokoll): photos, meter readings, defects, inventory, number of keys — signed by both.
 - [ ] <b>Energy certificate</b> (Energieausweis) — tells you roughly how expensive heating will be.
 
-# 6. Subletting and renting out a room
+# 6. Moving in — your first weeks
+
+- [ ] <b>Meter readings:</b> photograph the electricity and gas meters on handover day, with the meter numbers visible.
+- [ ] <b>Electricity and gas:</b> sign up with a supplier in your own name, ideally before you move in. If the supply is switched off, someone must be there with photo ID for the first connection, which costs a fee.[\[36\]](https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/5/Seite.180309)
+- [ ] <b>Compare prices</b> with the free [E-Control tariff calculator](https://www.e-control.at/tarifkalkulator). You can switch supplier at any time, but check your contract for a minimum term.
+- [ ] <b>Household insurance</b> (Haushaltsversicherung): not required by law, but strongly recommended, and some contracts ask for it.[\[37\]](https://ooe.arbeiterkammer.at/beratung/konsumentenschutz/versichern/Haushaltsversicherungsvergleich.html) It covers your belongings and usually includes <b>personal liability</b>, for example if your washing machine floods the flat below. In a shared flat, ask whether every flatmate is covered.
+- [ ] <b>Meldezettel</b> within 3 working days, then the <b>ORF fee</b> (see section 4).
+- [ ] <b>Boiler:</b> ask for the last service report and check the date on the sticker.
+- [ ] <b>Noticeboard:</b> photograph the chimney sweep dates and the house rules.
+
+# 7. Subletting and renting out a room
 
 Almost every main tenancy contract bans subletting — but in the full-MRG area the landlord can only rely on that ban for an <b>important reason</b>:[\[10\]](https://www.oesterreich.gv.at/themen/bauen_und_wohnen/wohnen/3/2/Seite.210218.html)
 
@@ -146,7 +226,7 @@ Partial subletting while you still live there is generally allowed. <b>Sublettin
 
 <b>If you're the one subletting:</b> put it in writing (room, rent, term, deposit, utilities, house rules) and make sure your subtenant can register their address.
 
-# 7. When conflict arises
+# 8. When conflict arises
 
 1. <b>Document everything:</b> photos with dates, emails, payment records, a log of problems.
 2. <b>Write to the landlord/property manager</b> (Hausverwaltung): describe the issue, what you want, a reasonable deadline.
@@ -163,12 +243,20 @@ Partial subletting while you still live there is generally allowed. <b>Sublettin
 
 Contacts from the City of Vienna's housing-advice page.[\[3\]](https://www.wien.gv.at/en/housing/housing-advice)
 
-# 8. Moving out
+# 9. Moving out
 
 - Give notice <b>in writing</b>, respecting the period and month-end rule.
 - Do a <b>handover with protocol</b> and photos; return all keys.
 - Ask for the <b>deposit with interest</b> in writing, with a deadline. If deductions are made, request an itemised list.
 - Deregister or update your Meldezettel within 3 working days.
+- Take final meter readings, give your energy supplier your new address and tell the OBS (ORF fee).
+
+### Do I have to repaint?
+
+- <b>Usually not.</b> There is no legal duty to repaint, and a standard clause in a pre-written contract that forces you to is generally invalid.
+- <b>You do have to repaint</b> if you agreed it individually with the landlord, if you got fair compensation for it (such as a rent-free month), if the walls are unusually worn, or if you painted them in a very unusual way, such as all black. A court accepted green and ochre walls as normal.
+- <b>Normal wear is fine:</b> drill holes for shelves, small marks on walls, scratches in the bath.
+- <b>If the landlord keeps part of your deposit for painting,</b> ask for the reason in writing and contact Mieterhilfe or the Arbeiterkammer.[\[38\]](https://wien.arbeiterkammer.at/beratung/wohnen/miete/auszug/Ausmalen.html)
 
 # Official sources
 
@@ -186,5 +274,10 @@ Contacts from the City of Vienna's housing-advice page.[\[3\]](https://www.wien.
 - [Arbeiterkammer Wien: broken boiler, who pays (German)](https://wien.arbeiterkammer.at/beratung/wohnen/miete/reparatur/Heiztherme_kaputt.html)
 - [City of Vienna (MA 36): checking gas appliances (PDF, German)](https://www.wien.gv.at/pdf/ma36/gasanalgen-ueberpruefung.pdf)
 - [RIS: § 14 Vienna fire law, chimney sweep inspections (PDF, German)](https://www.ris.bka.gv.at/Dokumente/Landesnormen/LWI40012080/LWI40012080.pdf)
+- [Arbeiterkammer Wien: what the landlord must repair (German)](https://wien.arbeiterkammer.at/beratung/wohnen/miete/reparatur/Erhaltungspflicht_des_Vermieters.html)
+- [Arbeiterkammer Wien: operating costs (German)](https://wien.arbeiterkammer.at/beratung/wohnen/miete/betriebskosten/Betriebskosten.html)
+- [Arbeiterkammer Wien: repainting when you move out (German)](https://wien.arbeiterkammer.at/beratung/wohnen/miete/auszug/Ausmalen.html)
+- [City of Vienna: house rules](https://www.wien.gv.at/en/housing/house-rules)
+- [City of Vienna: keeping a dog (PDF, German)](https://www.wien.gv.at/pdf/ma60/hundehaltung.pdf)
 
-<i>Last researched: October 2026. ORF fee, boiler and chimney sweep sections: December 2026.</i>
+<i>Last researched: October 2026. Sections 4, 6 and repainting: December 2026.</i>

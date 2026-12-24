@@ -165,8 +165,8 @@ sup.ref a:hover { background: var(--red); color: #fff; }
 .flow .step-n { width: 28px; height: 28px; font-size: .85rem; }
 
 .checklist { list-style: none; padding-left: 0 !important; }
-.checklist li { display: flex; gap: 10px; align-items: baseline; }
-.box { flex: none; width: 16px; height: 16px; border: 2px solid var(--red); border-radius: 4px; transform: translateY(3px); }
+.checklist li { position: relative; padding-left: 28px; }
+.box { position: absolute; left: 0; top: .3em; width: 16px; height: 16px; border: 2px solid var(--red); border-radius: 4px; }
 .box.done { background: var(--red); }
 
 .prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 8px; }
