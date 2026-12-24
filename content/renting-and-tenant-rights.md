@@ -81,6 +81,45 @@ The City of Vienna warns that newcomers often don't know the protection tenancy 
 - Register your address (<b>Meldezettel</b>) within <b>3 working days</b> of moving in.[\[9\]](https://www.wien.gv.at/en/housing/residence-registration)
 - Return the flat in the agreed condition (normal wear and tear is fine).
 
+### ORF fee (ORF-Beitrag, the old "GIS")
+
+- <b>Who pays:</b> every address where at least one adult has their main residence (<b>Hauptwohnsitz</b>). It doesn't matter whether you own a TV or radio.[\[12\]](https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/5/Seite.180303) A flat that is only your secondary residence (Nebenwohnsitz) costs nothing.
+- <b>How much:</b> <b>€15.30 a month</b> (€183.60 a year). Vienna adds no regional surcharge, and the amount stays the same in 2027.[\[13\]](https://www.finanz.at/news/orf-gebuehr-neuerung-2027-2028-11755/)
+- <b>Shared flats pay once.</b> All adults with their main residence there are jointly liable, so agree who registers and split the cost.[\[14\]](https://transparenzportal.gv.at/tdb/tp/leistung/1068378/185590281.pdf)
+- <b>What to do:</b> after your Meldezettel, ask your flatmates or landlord whether the address is already registered. If not, register without delay with the <b>OBS</b> at [orf.beitrag.at](https://orf.beitrag.at) or on 050 200 800. The fee starts the month after you register your residence.
+- <b>Paying:</b> once a year by payment slip, or in 2 or 6 instalments by direct debit.
+- <b>If you ignore it:</b> late payments cost 10% extra, and not registering after a reminder can mean a fine of up to €2,180.[\[14\]](https://transparenzportal.gv.at/tdb/tp/leistung/1068378/185590281.pdf)
+- <b>Exemption:</b> possible on application if your household income is low <b>and</b> you receive certain support, such as Studienbeihilfe or unemployment benefit. Being a student is not enough on its own.[\[15\]](https://www.oesterreich.gv.at/themen/hilfe_und_finanzielle_unterstuetzung_erhalten/3/Seite.1693900.html)
+- <b>Moving out:</b> tell the OBS, or the bills keep coming to your name.
+
+### Heater and boiler maintenance (Thermenwartung)
+
+This applies if your flat has its own gas boiler (<b>Therme</b>) or water heater. With district heating (Fernwärme) or central heating there is normally no boiler of your own to service.
+
+| <b>Job</b> | <b>Who arranges and pays</b> |
+| --- | --- |
+| Regular service (cleaning, check, worn seals) | <b>You</b> |
+| Repair or replacement of a boiler that was rented with the flat | <b>The landlord</b> |
+
+- <b>How often:</b> follow the manual. If it gives no interval, about <b>every 2 years</b> is reasonable.[\[16\]](https://wien.arbeiterkammer.at/beratung/wohnen/miete/reparatur/Heiztherme_kaputt.html) Check your contract too, as it may ask for more.
+- <b>Emissions check (Abgasmessung):</b> separate from the service. Gas boilers under 26 kW need one at least <b>every 4 years</b>; the sticker on the boiler shows the date of the last one.[\[17\]](https://ris.bka.gv.at/Dokumente/Landesnormen/LWI40010924/LWI40010924.pdf)
+- <b>Keep every service report</b> and hand over the latest one when you move out. If the boiler fails early because it was never serviced, the landlord can claim part of the cost from you.
+- <b>Boiler broken?</b> Report it to the landlord in writing and ask for a prompt repair. They can't refuse by saying it's your fault: they must repair first and argue about costs later. In one- or two-family houses and holiday flats, the contract may set different rules.[\[16\]](https://wien.arbeiterkammer.at/beratung/wohnen/miete/reparatur/Heiztherme_kaputt.html)
+- <b>Book in summer,</b> before the heating season rush.
+
+<callout icon="⚠️" color="red_bg">
+<b>Carbon monoxide (CO) has no smell and can kill.</b> Air the room while a gas heater is running, never block vents, and put a CO alarm near the boiler. New windows or an extractor fan can cut off its air supply, so have it rechecked. If you get a headache, dizziness or nausea near it: turn it off if you can do so at once, open windows, leave the flat and call <b>144</b> (ambulance) or <b>122</b> (fire brigade). For a gas smell, call <b>128</b> from outside.[\[18\]](https://www.wien.gv.at/pdf/ma36/gasanalgen-ueberpruefung.pdf)
+</callout>
+
+### Chimney sweep visits (Rauchfangkehrer)
+
+- <b>Why they come:</b> Vienna's fire law requires chimneys and flues to be inspected about <b>every 13 weeks</b>. Most of these checks happen in shared parts of the building.
+- <b>The one to be home for:</b> the yearly main visit (<b>Hauptkehrung</b>), when the sweep also checks gas boilers and stoves inside flats and whether they get enough air.[\[19\]](https://www.ris.bka.gv.at/Dokumente/Landesnormen/LWI40011170/LWI40011170.pdf)
+- <b>Your duty:</b> if you use a boiler or stove connected to a chimney, make sure the sweep can do the check on the announced date.[\[20\]](https://www.ris.bka.gv.at/Dokumente/Landesnormen/LWI40012080/LWI40012080.pdf) Can't be there? Give a neighbour the key, or call the number on the notice for another date.
+- <b>How you find out:</b> in buildings with more than two flats, the year's dates must be posted in the building at least 4 weeks before the first one. Take a photo of the notice.
+- <b>Cost:</b> regular sweeping is part of the building's operating costs (Betriebskosten), so you normally don't pay at the door.[\[21\]](https://www.jusline.at/gesetz/mrg/paragraf/21) If someone asks for cash, check with your property manager first.
+- <b>Not the same as the boiler service:</b> the sweep's visit doesn't replace your Thermenwartung.
+
 # 5. Before you sign — checklist
 
 - [ ] <b>View the flat</b> in person (or via someone you trust). Never pay before seeing it and having a contract.
@@ -143,5 +182,9 @@ Contacts from the City of Vienna's housing-advice page.[\[3\]](https://www.wien.
 - [Statistik Austria: Richtwerte from 1 April 2026 (PDF)](https://www.statistik.at/fileadmin/pages/2114/VOe_Richtwerte_Kategoriemieten_20260401.pdf)
 - [Arbeiterkammer Wien: tenancy FAQ 2026 (PDF, German)](https://wien.arbeiterkammer.at/service/broschueren/wohnen/Mietvertrag-FAQ-10S-2026.pdf)
 - [City of Vienna: residence registration](https://www.wien.gv.at/en/housing/residence-registration)
+- [oesterreich.gv.at: ORF fee (German)](https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/5/Seite.180303)
+- [Arbeiterkammer Wien: broken boiler, who pays (German)](https://wien.arbeiterkammer.at/beratung/wohnen/miete/reparatur/Heiztherme_kaputt.html)
+- [City of Vienna (MA 36): checking gas appliances (PDF, German)](https://www.wien.gv.at/pdf/ma36/gasanalgen-ueberpruefung.pdf)
+- [RIS: § 14 Vienna fire law, chimney sweep inspections (PDF, German)](https://www.ris.bka.gv.at/Dokumente/Landesnormen/LWI40012080/LWI40012080.pdf)
 
-<i>Last researched: October 2026.</i>
+<i>Last researched: October 2026. ORF fee, boiler and chimney sweep sections: December 2026.</i>
